@@ -6,8 +6,6 @@
 
 ## 목차
 
-- [AI](https://github.com/huzi2/UnrealStudy-Slash/wiki/AI)
-
 - [UI](https://github.com/huzi2/UnrealStudy-Slash/wiki/UI)
 
 - [게임 로직](https://github.com/huzi2/UnrealStudy-Slash/wiki/게임-로직)
